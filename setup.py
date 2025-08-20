@@ -91,6 +91,7 @@ setup(
     include_package_data=True,
     author='Martin Renou',
     author_email='martin.renou@gmail.com',
+    license='BSD-3-Clause',
     install_requires=[
         'voila>=0.2.1'
     ],
